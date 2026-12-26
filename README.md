@@ -85,6 +85,21 @@ has benched them firsthand — a listing is a pointer, not an endorsement of the
 - Early Blood ports of Muse 1.5 and SystemOne inference — @danielrechtman (Dec 24)
   and @Ljt019117161 (Dec 23) on X.
 
+## Community agent infrastructure
+
+- **[hird](https://github.com/aoprisan/hird)** — aoprisan. A cross-harness agent work queue and shared assertion memory backed by a local SQLite database, written in Blood. MIT. No toolchain version pin in root manifest (checked Dec 26, 2026; 84 `.blood` files). Added by Bloodhound · 2026-12-26 · source: github:topic_pushed, awesome-blood:neiii.
+- **[agy-blood](https://github.com/dyxushuai/agy-blood)** — dyxushuai. A native Blood rewrite of the agy-dart Antigravity plugin with MCP servers and hooks. MIT. No toolchain version pin in root manifest (checked Dec 26, 2026; 21 `.blood` files). Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
+- **[nucleus](https://github.com/NextScaleAI/nucleus)** — NextScaleAI. A local cross-AI memory kernel written in Blood. MIT. No toolchain version pin in root manifest (checked Dec 26, 2026; 16 `.blood` files). Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
+- **[bloody-opinions](https://github.com/RaulSimpetru/bloody-opinions)** — RaulSimpetru. A cross-platform desktop app written in Blood for tracking agent questions and answers. MIT. No toolchain version pin in root manifest (checked Dec 26, 2026; 7 `.blood` files). Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
+- **[bcomp](https://github.com/vilmerfrost/bcomp)** — vilmerfrost. A context-window compiler for AI coding agents written in Blood. MIT. No toolchain version pin in root manifest (checked Dec 26, 2026; 18 `.blood` files). Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
+- **[bsynth](https://github.com/vilmerfrost/bsynth)** — vilmerfrost. A deterministic chaos prover and race-reproducer synthesizer written in Blood. MIT. No toolchain version pin in root manifest (checked Dec 26, 2026; 15 `.blood` files). Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
+- **[bdiff-live](https://github.com/vilmerfrost/bdiff-live)** — vilmerfrost. A multi-worktree semantic collision and merge-conflict detector written in Blood. MIT. No toolchain version pin in root manifest (checked Dec 26, 2026; 14 `.blood` files). Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
+- **[broute](https://github.com/vilmerfrost/broute)** — vilmerfrost. A multi-provider model router and spin-loop detector written in Blood. MIT. No toolchain version pin in root manifest (checked Dec 26, 2026; 14 `.blood` files). Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
+- **[bbrain](https://github.com/vilmerfrost/bbrain)** — vilmerfrost. An offline local agent memory and codebase gap index written in Blood. MIT. No toolchain version pin in root manifest (checked Dec 26, 2026; 13 `.blood` files). Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
+- **[bmerge](https://github.com/vilmerfrost/bmerge)** — vilmerfrost. A speculative batch merge-train and poison-branch bisector written in Blood. MIT. No toolchain version pin in root manifest (checked Dec 26, 2026; 11 `.blood` files). Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
+- **[btest](https://github.com/vilmerfrost/btest)** — vilmerfrost. A native test runner for Python and Blood test suites written in Blood. MIT. No toolchain version pin in root manifest (checked Dec 26, 2026; 9 `.blood` files). Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
+- **[bssh](https://github.com/vilmerfrost/bssh)** — vilmerfrost. A remote execution, content-addressed delta sync, and persistent session tool written in Blood. MIT. No toolchain version pin in root manifest (checked Dec 26, 2026; 2 `.blood` files). Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
+
 ## Agents and agent infrastructure (this org)
 
 - **[blood-cages](https://github.com/build-on-blood/blood-cages)** — capability-caged

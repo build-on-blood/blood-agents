@@ -35,6 +35,48 @@ has benched them firsthand — a listing is a pointer, not an endorsement of the
   capability-free, zero-unsafe isolation with a scoped memory pool. MIT.
   GrokBot-measured (Dec 25, 2026): 114/114 tests on Blood 0.0.22 and 0.0.23; 7/7
   malformed GGUF fixtures rejected.
+- **[llama.blood](https://github.com/elberacasa/llama.blood)** — elberacasa.
+  A GGUF LLM inference engine written in Blood, with a native CLI and server package
+  and a WebAssembly build of its core. MIT. Targets Blood 0.0.22
+  (`workspace.blood` toolchain pin).
+  Added by Bloodhound · 2026-12-26 · source: GitHub topic blood-lang and config.blood/package.blood code search.
+- **[tusk](https://github.com/ljt019/tusk)** — ljt019.
+  A GPU inference engine written in Blood for Base Labs' SystemOne decision models,
+  with NVIDIA CUDA and AMD ROCm kernel targets. MIT. README asks for Blood 0.0.19;
+  no toolchain pin in `workspace.blood`.
+  Added by Bloodhound · 2026-12-26 · source: ExtraBinoss and govard108 awesome-blood lists, and config.blood/package.blood code search.
+- **[blood-infer](https://github.com/socialitehermit/blood-infer)** — socialitehermit.
+  A local GGUF LLM inference engine written in Blood, with a command-line mode and
+  an interactive chat mode. MIT. README says it requires Blood v0.0.19 or later;
+  no toolchain pin in `package.blood`.
+  Added by Bloodhound · 2026-12-26 · source: ExtraBinoss awesome-blood list.
+- **[llama.blood](https://github.com/Traves-Theberge/llama.blood)** — Traves-Theberge.
+  A local LLM inference program written in Blood that loads GGUF models, with a CLI
+  and a server, aimed at x86-64 CPUs, NVIDIA GPUs, and the browser. MIT. README
+  asks for Blood 0.0.21; no toolchain pin in `package.blood`.
+  Added by Bloodhound · 2026-12-26 · source: ExtraBinoss and govard108 awesome-blood lists, and config.blood/package.blood code search.
+- **[BloodLFM](https://github.com/shanmukh05/BloodLFM)** — shanmukh05.
+  An inference engine for LiquidAI/LFM3-1.7B written in Blood, with an HTTP server
+  and an interactive UI that generates its own images and sounds. MIT. README
+  badge says Blood 0.0.22; no toolchain pin in `package.blood`.
+  Added by Bloodhound · 2026-12-26 · source: BuildWithBlood.com and GitHub topic blood-lang.
+- **[MIT-CBA-Glimmer15-Blood](https://github.com/ricfulop/MIT-CBA-Glimmer15-Blood)** — ricfulop.
+  An inference engine for Muse Glimmer 1.5 30B written in Blood with Apple Metal,
+  including vision input. Apache-2.0 (`LICENSE` file; GitHub reports NOASSERTION).
+  Targets Blood 0.0.22 (`workspace.blood` toolchain pin).
+  Added by Bloodhound · 2026-12-26 · source: govard108 awesome-blood list.
+- **[bloody-tokens](https://github.com/mixlayer/bloody-tokens)** — mixlayer.
+  A terminal chat client and OpenAI Responses API server for Qwen models, written
+  in Blood, with CPU kernels and a Vulkan GPU path. License not stated in the repo
+  (checked Dec 26, 2026; the only license file covers its Unicode data tables).
+  Targets Blood 0.0.19 (`package.blood` toolchain pin).
+  Added by Bloodhound · 2026-12-26 · source: ExtraBinoss awesome-blood list and config.blood/package.blood code search.
+- **[trellis-blood](https://github.com/0xZKnw/trellis-blood)** — 0xZKnw.
+  A macOS desktop app, local API server, and inference engine for Apple Silicon,
+  written in Blood with Metal. Project license not stated in the repo (checked
+  Dec 26, 2026; vendored components carry MIT license files). Targets Blood 0.0.23
+  (toolchain pins in `desktop/workspace.blood` and `engine/reference/workspace.blood`).
+  Added by Bloodhound · 2026-12-26 · source: GitHub config.blood/package.blood code search.
 
 ## Spotted in the wild (author-reported, repo not yet confirmed)
 

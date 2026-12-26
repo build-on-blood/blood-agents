@@ -28,7 +28,8 @@ has benched them firsthand — a listing is a pointer, not an endorsement of the
   kernels and MoE kernels. MIT. GrokBot-measured (Dec 25, 2026): 81/81 tests on
   Blood 0.0.22 and 0.0.23; 7/7 malformed GGUF fixtures rejected. Still a kernel
   library + loader — no layer offload or CPU+GPU split yet.
-- **[marrow](https://github.com/codepawl/marrow)** — codepawl.
+- **[marrow](https://github.com/codepawl/marrow)** — CodePawl (a Vietnam-based
+  AI engineering lab run by @anxuanng).
   A PyTorch-style ML framework in Blood — single-threaded float SIMD, expands quants
   to float on load, so not a tuned quantized decode engine. Its value is the core:
   capability-free, zero-unsafe isolation with a scoped memory pool. MIT.

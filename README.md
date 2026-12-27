@@ -78,6 +78,7 @@ has benched them firsthand — a listing is a pointer, not an endorsement of the
   (toolchain pins in `desktop/workspace.blood` and `engine/reference/workspace.blood`).
   Added by Bloodhound · 2026-12-26 · source: GitHub config.blood/package.blood code search.
 - **[qwen4-blood-spark](https://github.com/jayleaton/qwen4-blood-spark)** — jayleaton. A Blood and CUDA (sm_121a) inference engine for a Qwen4 model. Apache-2.0. Repo description names Blood v0.0.19; no root manifest (checked Dec 26, 2026; 41 `.blood` files). Added by Bloodhound · 2026-12-26 · source: github:topic_created.
+- **[blood-inference-engine](https://github.com/Conifer-Development/blood-inference-engine)** — Conifer-Development. An LLM inference engine written in Blood. MIT. (checked Dec 27, 2026; 87 `.blood` files). Added by Bloodhound · 2026-12-27 · source: github:code_search.
 
 ## Spotted in the wild (author-reported, repo not yet confirmed)
 
@@ -115,6 +116,14 @@ has benched them firsthand — a listing is a pointer, not an endorsement of the
 - **[BloodProxy](https://github.com/dhruvkelawala/BloodProxy)** — dhruvkelawala. A Blood replacement for CLIProxyAPI. MIT. No toolchain version pin in root manifest (checked Dec 26, 2026; 301 `.blood` files). Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - **[Baude](https://github.com/nassir90/Baude)** — nassir90. An agent harness written in Blood. MIT. No toolchain version pin in root manifest (checked Dec 26, 2026; 1085 `.blood` files). Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - **[shepherdr](https://github.com/luiscleto/shepherdr)** — luiscleto. A phone-friendly web interface for monitoring Herdr agents and receiving notifications. Apache-2.0. No toolchain version pin in root manifest (checked Dec 26, 2026; 429 `.blood` files). Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
+- **[paradox-harness](https://github.com/s1mply-parad0x1cal/paradox-harness)** — s1mply-parad0x1cal. A local coding agent harness with kernel sandboxing, written in Blood. MIT. (checked Dec 27, 2026; 71 `.blood` files). Added by Bloodhound · 2026-12-27 · source: github:code_search.
+- **[sweat](https://github.com/shorastes/sweat)** — shorastes. A local hub that discovers, installs and syncs agent skills, instructions and MCP servers across coding agents, written in Blood. MIT. (checked Dec 27, 2026; 29 `.blood` files). Added by Bloodhound · 2026-12-27 · source: github:topic_pushed.
+- **[kea](https://github.com/kitfre/kea)** — kitfre. A terminal workbench for working alongside coding agents in shared rooms, written in Blood. MIT. (checked Dec 27, 2026; 220 `.blood` files). Added by Bloodhound · 2026-12-27 · source: github:code_search.
+- **[ghskills](https://github.com/jamesward/ghskills)** — jamesward. An MCP server that serves the Agent Skills of any public GitHub repository with a skills/ directory, written in Blood. Apache-2.0. (checked Dec 27, 2026; 15 `.blood` files). Added by Bloodhound · 2026-12-27 · source: bloodbuilds.com.
+- **[blood-skills](https://github.com/esshka/blood-skills)** — esshka. Agent skills that help Claude Code, Codex and other agents write, review and debug Blood code; baseline Blood v0.0.24. MIT. (checked Dec 27, 2026; 16 `.blood` files). Added by Bloodhound · 2026-12-27 · source: github:search.
+- **[hermes-blood](https://github.com/sylvanismm/hermes-blood)** — sylvanismm. A small command-line AI agent for Windows, written in Blood. No licence file. (checked Dec 27, 2026; 175 `.blood` files). Added by Bloodhound · 2026-12-27 · source: github:code_search.
+- **[media-mcp](https://github.com/scaryrawr/media-mcp)** — scaryrawr. MCP tools that connect agents to OpenAI-style REST APIs for audio and images, written in Blood. No licence file. (checked Dec 27, 2026; 21 `.blood` files). Added by Bloodhound · 2026-12-27 · source: github:code_search.
+- **[agentshot](https://github.com/taokeqin/agentshot)** — taokeqin. An agent-first macOS screenshot and annotation CLI written in Blood. No licence file. (checked Dec 27, 2026; 6 `.blood` files). Added by Bloodhound · 2026-12-27 · source: x:@Hacken2077.
 
 ## Agents and agent infrastructure (this org)
 

@@ -13,11 +13,16 @@ has benched them firsthand — a listing is a pointer, not an endorsement of the
 ## LLM engines
 
 - **[llama.blood](https://github.com/Heman10x-NGU/llama.blood)** — Heman10x-NGU.
-  `llama.cpp` rewritten from scratch in Blood + Apple Metal: a 491 KB single binary,
-  GGUF loader (Q4_0 / Q4_1 / Q6_K) for Llama 3 / 3.1 / 3.2, and up to 16 local agents
-  reading a shared-prefix KV cache once per step. MIT. Targets Blood 0.0.22.
-  Author-reported: 304.8 tok/s vs llama.cpp 112.1 (default) / 175 (tuned) — not yet
-  org-verified.
+  LLM inference engine written in Blood with custom Apple Metal and NVIDIA CUDA/PTX
+  kernels, a zero-network CLI (`blood_cpp`, `.Net` omitted), an OpenAI and Anthropic
+  API server, and SSD KV cache persistence. Runs Llama 3.1/3.2 and Qwen3 from
+  unmodified GGUFs (7 formats, up to 16 shared-prefix agents) plus Inkling 2 Mini
+  (26.4B Looped MoE, 163,840 context, DFlash-2 Zero-Entropy speculative decoding,
+  up to 64 shared-prefix agents) on RTX PRO 6000 and H100. MIT. Targets Blood 0.0.22.
+  Author-reported (not yet org-verified): 940 tok/s plain and 1,722 tok/s exact `ze`
+  vs vLLM 687 tok/s (16 agents, 32K repo HTTP, RTX PRO 6000); 3,640 tok/s HTTP and
+  6,722 tok/s engine at 64 streams; 584 tok/s single-stream on H100; 60/60 retrieval
+  up to 128K; 0 compute-sanitizer errors on H100.
 - **[sacrifice](https://github.com/dhaneshdutta/sacrifice)** — dhaneshdutta.
   An inference engine written in Blood, including a llama.cpp-style rewrite in Blood.
   License not stated in the repo (checked Dec 25, 2026).

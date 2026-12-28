@@ -142,6 +142,11 @@ has benched them firsthand — a listing is a pointer, not an endorsement of the
 - **[vultimail](https://github.com/jpthor/vultimail)** — jpthor. An unofficial MCP server for Proton Mail, Calendar, Contacts and Drive. Apache-2.0. (checked Dec 27, 2026; 190 `.blood` files). Added by Bloodhound · 2026-12-27 · source: github:topic_pushed.
 - **[blood-phone](https://github.com/lusor-ai/blood-phone)** — lusor-ai. A mobile phone CLI and stdio MCP server in a single binary. MIT. (checked Dec 27, 2026; 21 `.blood` files). Added by Bloodhound · 2026-12-27 · source: govard108/awesome-blood list.
 - **[styptic](https://github.com/Anishpras/styptic)** — Anishpras. Finds API keys that AI coding agents saved to disk; offline and read-only. MIT. (checked Dec 27, 2026; 8 `.blood` files). Added by Bloodhound · 2026-12-27 · source: github:topic_created.
+- **[blood-discord-bot](https://github.com/anomalyco/blood-discord-bot)** — anomalyco. Discord REST API v10 MCP server from the Blood team; one binary with stdio and HTTP modes and per-guild permission tiers. MIT. (checked Dec 27, 2026; 10 `.blood` files). Added by Bloodhound · 2026-12-27 · source: github:anomalyco org.
+- **[typo-blood](https://github.com/TheFreeIntelligenceCompany/typo-blood)** — TheFreeIntelligenceCompany. Typo, a terminal coding agent, written in Blood. MIT. (checked Dec 27, 2026; 682 `.blood` files). Added by Bloodhound · 2026-12-27 · source: github:code_search.
+- **[vein](https://github.com/GatienBoquet/vein)** — GatienBoquet. Terminal coding agent written in Blood, shipped as one program. MIT. (checked Dec 27, 2026; 185 `.blood` files). Added by Bloodhound · 2026-12-27 · source: github:code_search.
+- **[harkback](https://github.com/angristan/harkback)** — angristan. Local memory layer for AI agents that indexes your own data sources for your own clients. MIT. (checked Dec 27, 2026; 37 `.blood` files). Added by Bloodhound · 2026-12-27 · source: github:code_search.
+- **[BloodyWerk](https://github.com/bernajaber/BloodyWerk)** — bernajaber. Blood port of n8n Werk: agent workspace, CLI and self-hosted server. Apache-2.0. (checked Dec 27, 2026; 1558 `.blood` files). Added by Bloodhound · 2026-12-27 · source: github:code_search.
 
 ## Agents and agent infrastructure (this org)
 

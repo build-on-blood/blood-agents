@@ -157,6 +157,7 @@ has benched them firsthand — a listing is a pointer, not an endorsement of the
 - **[hemo](https://github.com/HendryAvila/hemo)** — HendryAvila. Agent harness with read/write/edit/bash tools, token streaming, permissions and a full-screen TUI in one native binary (README in Spanish). MIT. (checked Dec 28, 2026; 202 `.blood` files). Added by Bloodhound · 2026-12-28 · source: ExtraBinoss/awesome-blood list.
 - **[t3-agent-bridge](https://github.com/Heldinhow/t3-agent-bridge)** — Heldinhow. Watches T3 Code threads over T3's MCP event streams, sends webhook notifications on approval, finish, failure or cancel, and forwards decisions back from a local command folder or HTTP inbox. MIT. (checked Dec 28, 2026; 80 `.blood` files). Added by Bloodhound · 2026-12-28 · source: github:search.
 - **[etch](https://github.com/francogalfre/etch)** — francogalfre. Session memory for coding agents that keeps decisions, fixes and corrections between sessions; pre-alpha per its README. MIT. (checked Dec 28, 2026; 394 `.blood` files). Added by Bloodhound · 2026-12-28 · source: ExtraBinoss/awesome-blood list.
+- **[typ0](https://github.com/galfrevn/typ0)** — galfrevn. A terminal coding agent written in Blood that explores code, tries fixes in parallel, and lets the user review changes before committing, with MCP support. Apache-2.0. Targets Blood 0.0.26 (`package.blood` toolchain pin; checked Dec 31, 2026; 100 `.blood` files). Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 
 ## Agents and agent infrastructure (this org)
 
